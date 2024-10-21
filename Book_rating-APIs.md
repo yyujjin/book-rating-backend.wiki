@@ -1,3 +1,12 @@
+# 로그인
+
+### 1. Get UserInfo
+- **Description**: 로그인된 유저의 정보를 받아옵니다.
+- **Method**: `POST`
+- **Endpoint**: `/loginInfo`
+
+
+
 # 태그
 
 ### 1. Get tags
