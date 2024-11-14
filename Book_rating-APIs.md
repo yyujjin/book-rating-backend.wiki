@@ -67,9 +67,9 @@
 
 - **Description**: 모든 책의 목록을 조회합니다. 페이징 처리가 되어 있어, 특정 페이지의 데이터를 가져올 수 있습니다.
 - **Method**: `GET`
-- **Endpoint**: `/books?page=1`
-  - `page`는 조회할 페이지 번호입니다. 기본값은 1이며, 첫 번째 페이지부터 시작합니다.
-  - 한 페이지당 10개의 책 목록이 반환됩니다.
+- **Endpoint**: `/books?page={page}`
+   - `page`는 조회할 페이지 번호입니다.
+   - 기본값은 1이고, 한 페이지당 10개의 데이터가 조회됩니다.
  
 - **Response**:
   
@@ -187,22 +187,23 @@
 
 - **Description**: 특정 책에 대한 리뷰 목록을 조회합니다.
 - **Method**: `GET`
-- **Endpoint**: `/books/{bookId}/reviews?page=1`
-  - `page`는 조회할 페이지 번호입니다. 기본값은 1이며, 첫 번째 페이지부터 시작합니다.
-  - 한 페이지당 10개의 책 목록이 반환됩니다.
+- **Endpoint**: `/books/{bookId}/reviews?page={page}`
+  - `page`는 조회할 페이지 번호입니다.
+  - 기본값은 1이고, 한 페이지당 10개의 데이터가 최신순(내림차순)으로 조회됩니다.
+  
 - **Response**:
     
     ```json
     {
         "reviews": [
             {
-                "id": 1,
+                "id": 5,
                 "rating": 5,
                 "content": "Amazing book! A must-read for everyone.",
                 "updatedAt": "2024-10-09T18:41:49.47655"
             },
             {
-                "id": 2,
+                "id": 4,
                 "rating": 4,
                 "content": "Really enjoyed the depth of the characters and the storyline.",
                 "updatedAt": "2024-10-09T18:41:49.47655"
