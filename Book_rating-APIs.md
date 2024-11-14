@@ -1,10 +1,36 @@
 # 로그인
 
+- **Description**: 사용자를 Google 로그인 페이지로 리다이렉트합니다.
+- **Method**: `GET`
+- **Endpoint**: `/login`
+- **Response**: 
+  - **Success**: 사용자가 성공적으로 로그인하면, https://book-rating-frontend.vercel.app/loginSuccess로 리다이렉트됩니다.
+  - **Fail**: 로그인에 실패하면, https://book-rating-frontend.vercel.app/loginSuccess?error=true로 리다이렉트됩니다.
+
+# 로그아웃
+
+- **Description**: 사용자가 로그아웃을 요청하면 `JWT`토큰을 삭제합니다.
+- **Method**: `GET`
+- **Endpoint**: `/logout`
+- **Response**: 
+  - **200 OK**
+  
+
+# 유저 정보
+
 ### 1. Get UserInfo
 - **Description**: 로그인된 유저의 정보를 받아옵니다.
 - **Method**: `POST`
 - **Endpoint**: `/loginInfo`
-
+- **Response**:
+  ```json
+    {
+       "id": null,
+       "providerId": "구글 고유 ID",
+       "email": "구글 이메일",
+       "avatar": "이미지 URL"
+     }
+  ```
 
 
 # 태그
@@ -39,11 +65,14 @@
 
 ### 1. Get Books
 
-- **Description**: 모든 책의 목록을 조회합니다.
+- **Description**: 모든 책의 목록을 조회합니다. 페이징 처리가 되어 있어, 특정 페이지의 데이터를 가져올 수 있습니다.
 - **Method**: `GET`
-- **Endpoint**: `/books`
+- **Endpoint**: `/books?page=1`
+  - `page`는 조회할 페이지 번호입니다. 기본값은 1이며, 첫 번째 페이지부터 시작합니다.
+  - 한 페이지당 10개의 책 목록이 반환됩니다.
+ 
 - **Response**:
-    
+  
     ```json
     [
         {
@@ -152,15 +181,15 @@
     ```
     
 
----
-
 # 리뷰
 
 ### 1. **Get Reviews**
 
 - **Description**: 특정 책에 대한 리뷰 목록을 조회합니다.
 - **Method**: `GET`
-- **Endpoint**: `/books/{bookId}/reviews`
+- **Endpoint**: `/books/{bookId}/reviews?page=1`
+  - `page`는 조회할 페이지 번호입니다. 기본값은 1이며, 첫 번째 페이지부터 시작합니다.
+  - 한 페이지당 10개의 책 목록이 반환됩니다.
 - **Response**:
     
     ```json
