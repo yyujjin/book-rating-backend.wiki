@@ -120,7 +120,8 @@
         "id": 7,
         "isbn": "10101011",
         "title": "book1",
-        "tagIds": [8,3]       
+        "tagIds": [8,3],
+        "bookCoverUrl": "bookurl"       
     }
     ```
     
