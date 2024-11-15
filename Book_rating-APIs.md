@@ -201,12 +201,16 @@
                 "rating": 5,
                 "content": "Amazing book! A must-read for everyone.",
                 "updatedAt": "2024-10-09T18:41:49.47655"
+                "userId": 2,
+                "userAvatar": "https://lh3.googleusercontent.com/a/ACg8ocIKKLUq7hj4FYALKlcvrzrA5UkfQZTfQow271Wgq6paIhVAVSRu=s96-c"
             },
             {
                 "id": 4,
                 "rating": 4,
                 "content": "Really enjoyed the depth of the characters and the storyline.",
                 "updatedAt": "2024-10-09T18:41:49.47655"
+                "userId": 3,
+                "userAvatar": "https://lh3.googleusercontent.com/a/ACg8ocIKKLUq7hj4FYALKlcvrzrA5UkfQZTfQow271Wgq6paIhVAVSRu=s96-c"
             }
         ],
         "averageRating": 3.0
