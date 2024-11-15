@@ -79,7 +79,6 @@
             "id": 1,
             "isbn": "9780060935467",
             "title": "To Kill a Mockingbird",
-            "bookCoverUrl": "bookurl",
             "tags": [
                 {
                     "id": 1,
@@ -89,7 +88,8 @@
                     "id": 7,
                     "name": "American"
                 }
-            ]
+            ],
+            "bookCoverUrl": "bookurl"
         }
     ]
     
