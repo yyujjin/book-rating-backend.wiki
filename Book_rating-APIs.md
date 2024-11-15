@@ -76,21 +76,22 @@
     ```json
     [
         {
-            "id": 1,
-            "isbn": "9780060935467",
-            "title": "To Kill a Mockingbird",
-            "tags": [
-                {
-                    "id": 1,
-                    "name": "Classic"
-                },
-                {
-                    "id": 7,
-                    "name": "American"
-                }
-            ],
-            "bookCoverUrl": "bookurl"
-        }
+           "id": 1,
+           "isbn": "1010",
+           "title": "세일러문",
+           "tagIds": null,
+           "tags": [
+               {
+                   "id": 1,
+                   "name": "Classic"
+               },
+               {
+                   "id": 2,
+                   "name": "Dystopian"
+               }
+           ],
+           "bookCoverUrl": "asdfdefe"
+    }
     ]
     
     ```
@@ -117,11 +118,23 @@
     
     ```json
     {
-        "id": 7,
-        "isbn": "10101011",
-        "title": "book1",
-        "tagIds": [8,3],
-        "bookCoverUrl": "bookurl"       
+        {
+           "id": 22,
+           "isbn": "10101011",
+           "title": "book1",
+           "average": 0.0,
+           "bookCoverUrl": "bookurl",
+           "tags": [
+               {
+                   "id": 3,
+                   "name": "Romance"
+               },
+               {
+                   "id": 8,
+                   "name": "British"
+               }
+           ]
+       }    
     }
     ```
     
