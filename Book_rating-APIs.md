@@ -79,16 +79,9 @@
            "id": 1,
            "isbn": "1010",
            "title": "세일러문",
-           "tagIds": null,
-           "tags": [
-               {
-                   "id": 1,
-                   "name": "Classic"
-               },
-               {
-                   "id": 2,
-                   "name": "Dystopian"
-               }
+           "tagIds": [
+               8,
+               3
            ],
            "bookCoverUrl": "asdfdefe"
     }
@@ -124,16 +117,10 @@
            "title": "book1",
            "average": 0.0,
            "bookCoverUrl": "bookurl",
-           "tags": [
-               {
-                   "id": 3,
-                   "name": "Romance"
-               },
-               {
-                   "id": 8,
-                   "name": "British"
-               }
-           ]
+           "tagIds": [
+               8,
+               3
+           ],
        }    
     }
     ```
