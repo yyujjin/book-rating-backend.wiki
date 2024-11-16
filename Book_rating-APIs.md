@@ -79,10 +79,16 @@
            "id": 1,
            "isbn": "1010",
            "title": "세일러문",
-           "tagIds": [
-               8,
-               3
-           ],
+           "tags": [
+               {
+                   "id": 3,
+                   "name": "Romance"
+               },
+               {
+                   "id": 8,
+                   "name": "British"
+               }
+            ],
            "bookCoverUrl": "asdfdefe"
     }
     ]
@@ -101,7 +107,7 @@
     {
       "isbn": "10101011",
       "title": "book1",
-      "tagIds": [3, 8],
+      "tags": [3, 8],
       "bookCoverUrl": "bookurl"
     }
     ```
@@ -117,10 +123,16 @@
            "title": "book1",
            "average": 0.0,
            "bookCoverUrl": "bookurl",
-           "tagIds": [
-               8,
-               3
-           ],
+           "tags": [
+               {
+                   "id": 3,
+                   "name": "Romance"
+               },
+               {
+                   "id": 8,
+                   "name": "British"
+               }
+            ],
        }    
     }
     ```
@@ -175,13 +187,9 @@
 - **Endpoint**: `/books/{id}`
 - **Response**:
     - **200 OK**: No body
-    - **400 ERROR**:
-    
-    ```json
-    {
-        "error": "존재하지 않는 책입니다"
-    }
-    ```
+    - **400 ERROR** :
+      - 존재하지 않는 책일 경우 
+      - 삭제하려는 책에 리뷰가 있을 경우 
     
 
 # 리뷰
