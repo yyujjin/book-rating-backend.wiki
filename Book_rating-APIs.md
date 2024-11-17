@@ -90,7 +90,7 @@
                }
             ],
            "bookCoverUrl": "asdfdefe",
-           "average": 3.0"
+           "average": 3.0
         }
     ]
     
