@@ -89,8 +89,9 @@
                    "name": "British"
                }
             ],
-           "bookCoverUrl": "asdfdefe"
-    }
+           "bookCoverUrl": "asdfdefe",
+           "average": 3.0"
+        }
     ]
     
     ```
