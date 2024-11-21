@@ -81,6 +81,7 @@
         }
     }
 ]
+```
 
 ## `post` : /books/{bookId}/reviews
 ### request
@@ -89,6 +90,7 @@
   "rating": 5,
   "content": "string"
 }
+```
 ### respone
 - `200`
 ```json
@@ -105,11 +107,14 @@
 - `400` : 책 없을 경우, 내용 입력안할경우, 평점 0이하 5이상일 경우 
 
 ## `patch` : /books/{bookId}/reviews/{id}
+
 ### request
 ```json
 {
   "content": "17책 리뷰 수정"
 }
+```
+
 ### response
 - `200`
 ```json
@@ -149,6 +154,8 @@
   "username": "나르시스",
   "password": "1234"
 }
+```
+
 ### response
 - `200`
 ```json
@@ -189,7 +196,7 @@ password : 비밀번호
             "content": "짱 재밌음",
             "updatedAt": "2024-11-21T04:59:43.174705",
             "userId": 12,
-            "user": 김춘배
+            "user": "김춘배"
         }
 }
 ```
