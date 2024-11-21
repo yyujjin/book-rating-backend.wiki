@@ -1,5 +1,5 @@
-# books
-## `get` : /books
+# 📌 books
+## ✔️ `get` : /books
 
 ### response
 -  `200`
@@ -24,7 +24,7 @@
     }
 ]
 ```
-## `post` : /books
+## ✔️ `post` : /books
 ### request
 ```json
 {
@@ -57,12 +57,12 @@
 ```
 - `409` : isbn 중복
 
-## `delete` : /books/{id}
+## ✔️ `delete` : /books/{id}
 ### response
 - `200`
 
-# Reviews
-## `get` : /books/{bookId}/reviews
+# 📌 Reviews
+## ✔️ `get` : /books/{bookId}/reviews
 ### response
 - `200`
 ```json
@@ -83,7 +83,7 @@
 ]
 ```
 
-## `post` : /books/{bookId}/reviews
+## ✔️ `post` : /books/{bookId}/reviews
 ### request
 ```json
 {
@@ -106,7 +106,7 @@
 ```
 - `400` : 책 없을 경우, 내용 입력안할경우, 평점 0이하 5이상일 경우 
 
-## `patch` : /books/{bookId}/reviews/{id}
+## ✔️ `patch` : /books/{bookId}/reviews/{id}
 
 ### request
 ```json
@@ -124,11 +124,11 @@
 ```
 - `400`
 
-## `delete` : /books/{bookId}/reviews/{id}
+## ✔️ `delete` : /books/{bookId}/reviews/{id}
 ### response
 - `200`
 
-## `get` : /books/{bookId}/reviews/my-review
+## ✔️ `get` : /books/{bookId}/reviews/my-review
 ### response
 - `200`
 ```json
@@ -146,8 +146,8 @@
 ]
 ```
 
-# Auth
-## `post` : /auth/register
+# 📌 Auth
+## ✔️ `post` : /auth/register
 ### request
 ```json
 {
@@ -168,7 +168,7 @@
 }
 ```
 
-## `post` : /auth/login ✅
+## ✔️ `post` : /auth/login ✅
 ### request
 ```form-data
 username : 나르시스
@@ -177,11 +177,11 @@ password : 비밀번호
 ### response
 - `201`
 
-## `get` : /auth/logout
+## ✔️ `get` : /auth/logout
 ### response
 - `200`
 
-## `get` : /auth/me
+## ✔️ `get` : /auth/me
 ### response
 - `200`
 ```json
